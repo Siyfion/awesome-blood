@@ -144,6 +144,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, and zero-import WebAssembly build.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
+- [Coagula](https://github.com/Siyfion/coagula) - API workbench in a single native binary written in Blood, with a curl-style CLI, desktop GUI, TUI, load/race/diff testing, and a 13-tool MCP server.
 
 ## Examples & Demos
 
